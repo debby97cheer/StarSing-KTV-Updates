@@ -1,7 +1,7 @@
 {
-    "mirror_url":  "https://gh-proxy.com/https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.6/KtvTvApp-v2.6-slim.apk",
-    "updated_at":  "2026-12-28 12:17:18",
-    "url":  "https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.6/KtvTvApp-v2.6-slim.apk",
-    "version":  "2.6",
-    "notes":  "v2.6：应用内直下APK与自动安装，实时零缓存更新检测"
+    "mirror_url":  "https://gh-proxy.com/https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.7/KtvTvApp-v2.7-slim.apk",
+    "updated_at":  "2026-12-28 18:09:11",
+    "url":  "https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.7/KtvTvApp-v2.7-slim.apk",
+    "version":  "2.7",
+    "notes":  "v2.7：修复小米电视 USB 麦克风有分贝无声音输出（实时混响出声已打通）"
 }
