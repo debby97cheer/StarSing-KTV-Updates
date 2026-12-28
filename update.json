@@ -1,7 +1,7 @@
 {
-    "mirror_url":  "https://gh-proxy.com/https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.8/KtvTvApp-v2.8-slim.apk",
-    "updated_at":  "2026-12-28 19:16:18",
-    "url":  "https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.8/KtvTvApp-v2.8-slim.apk",
-    "version":  "2.8",
-    "notes":  "v2.8：麦音调节与低延迟、修复MV拉伸、录音暂停、高保真音效/弹幕、插队秒播"
+    "version":  "2.9",
+    "versionCode":  20,
+    "apkName":  "KtvTvApp-v2.9-slim.apk",
+    "downloadUrl":  "https://github.com/debby97cheer/StarSing-KTV-Updates/releases/download/v2.9/KtvTvApp-v2.9-slim.apk",
+    "releaseNotes":  "麦克风48kHz FastMixer低延迟、新增MV伴奏音量调节、真实基频音准打分、歌词速度/进度大范围手动对齐、屏蔽酷我登录提示、同屏10条弹幕与鸡蛋/鲜花/鼓掌全屏粒子特效"
 }
